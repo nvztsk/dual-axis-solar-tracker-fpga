@@ -1,0 +1,18 @@
+# Xilinx Vivado generated files
+*.jou
+*.log
+*.str
+*.dmp
+*.xpr
+solar_tracker_vivado/
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+xsim.dir/
+*.wdb
+*.pb
+*.vcd
